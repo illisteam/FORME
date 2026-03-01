@@ -1,0 +1,137 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.8.0
+2 info using node@v24.13.1
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/illizm-alpha/Desktop/Studio Untitle/FORME/.npmrc
+5 silly config load:file:/Users/illizm-alpha/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install @tensorflow/tfjs @tensorflow/tfjs-react-native @tensorflow-models/coco-ssd expo-gl-cpp
+8 verbose argv "install" "--save" "--cache" "firebase" "@tensorflow/tfjs" "@tensorflow/tfjs-react-native" "@tensorflow-models/coco-ssd" "expo-gl-cpp"
+9 verbose logfile logs-max:10 dir:/Users/illizm-alpha/Desktop/Studio Untitle/FORME/firebase/_logs/2026-02-28T17_05_04_586Z-
+10 verbose logfile /Users/illizm-alpha/Desktop/Studio Untitle/FORME/firebase/_logs/2026-02-28T17_05_04_586Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly idealTree buildDeps
+14 silly fetch manifest @react-native-async-storage/async-storage@2.2.0
+15 silly packumentCache full:https://registry.npmjs.org/@react-native-async-storage%2fasync-storage cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/npm 182ms
+17 http fetch GET 200 https://registry.npmjs.org/@react-native-async-storage%2fasync-storage 357ms (cache miss)
+18 silly packumentCache full:https://registry.npmjs.org/@react-native-async-storage%2fasync-storage set size:undefined disposed:false
+19 silly fetch manifest react-native@0.83.2
+20 silly packumentCache full:https://registry.npmjs.org/react-native cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/react-native 116ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/react-native set size:undefined disposed:false
+23 silly fetch manifest @types/react@^19.1.1
+24 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+25 http fetch GET 200 https://registry.npmjs.org/@types%2freact 54ms (cache miss)
+26 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+27 silly fetch manifest react@19.2.0
+28 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+29 http fetch GET 200 https://registry.npmjs.org/react 86ms (cache miss)
+30 silly packumentCache full:https://registry.npmjs.org/react set size:undefined disposed:false
+31 silly fetch manifest expo-camera@~55.0.9
+32 silly packumentCache full:https://registry.npmjs.org/expo-camera cache-miss
+33 http fetch GET 200 https://registry.npmjs.org/expo-camera 210ms (cache miss)
+34 silly packumentCache full:https://registry.npmjs.org/expo-camera set size:undefined disposed:false
+35 silly fetch manifest expo@~55.0.4
+36 silly packumentCache full:https://registry.npmjs.org/expo cache-miss
+37 http fetch GET 200 https://registry.npmjs.org/expo 55ms (cache miss)
+38 silly packumentCache full:https://registry.npmjs.org/expo set size:undefined disposed:false
+39 silly fetch manifest @expo/dom-webview@*
+40 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview cache-miss
+41 http fetch GET 200 https://registry.npmjs.org/@expo%2fdom-webview 51ms (cache miss)
+42 silly packumentCache full:https://registry.npmjs.org/@expo%2fdom-webview set size:undefined disposed:false
+43 silly fetch manifest @expo/metro-runtime@*
+44 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/@expo%2fmetro-runtime 37ms (cache miss)
+46 silly packumentCache full:https://registry.npmjs.org/@expo%2fmetro-runtime set size:undefined disposed:false
+47 silly fetch manifest react-dom@*
+48 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+49 http fetch GET 200 https://registry.npmjs.org/react-dom 103ms (cache miss)
+50 silly packumentCache full:https://registry.npmjs.org/react-dom set size:undefined disposed:false
+51 silly fetch manifest react@^19.2.4
+52 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+53 http cache https://registry.npmjs.org/react 8ms (cache hit)
+54 silly packumentCache full:https://registry.npmjs.org/react set size:6523821 disposed:false
+55 silly fetch manifest react-native-webview@*
+56 silly packumentCache full:https://registry.npmjs.org/react-native-webview cache-miss
+57 http fetch GET 200 https://registry.npmjs.org/react-native-webview 38ms (cache miss)
+58 silly packumentCache full:https://registry.npmjs.org/react-native-webview set size:undefined disposed:false
+59 silly fetch manifest react-native-web@*
+60 silly packumentCache full:https://registry.npmjs.org/react-native-web cache-miss
+61 http fetch GET 200 https://registry.npmjs.org/react-native-web 35ms (cache miss)
+62 silly packumentCache full:https://registry.npmjs.org/react-native-web set size:undefined disposed:false
+63 silly fetch manifest expo-gl@~55.0.9
+64 silly packumentCache full:https://registry.npmjs.org/expo-gl cache-miss
+65 http fetch GET 200 https://registry.npmjs.org/expo-gl 215ms (cache miss)
+66 silly packumentCache full:https://registry.npmjs.org/expo-gl set size:undefined disposed:false
+67 silly fetch manifest react-native-reanimated@*
+68 silly packumentCache full:https://registry.npmjs.org/react-native-reanimated cache-miss
+69 http fetch GET 200 https://registry.npmjs.org/react-native-reanimated 76ms (cache miss)
+70 silly packumentCache full:https://registry.npmjs.org/react-native-reanimated set size:undefined disposed:false
+71 silly fetch manifest react-native-worklets@>=0.7.0
+72 silly packumentCache full:https://registry.npmjs.org/react-native-worklets cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/react-native-worklets 36ms (cache miss)
+74 silly packumentCache full:https://registry.npmjs.org/react-native-worklets set size:undefined disposed:false
+75 silly fetch manifest @babel/core@*
+76 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/@babel%2fcore 32ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@babel%2fcore set size:undefined disposed:false
+79 silly fetch manifest @tensorflow/tfjs@*
+80 silly packumentCache full:https://registry.npmjs.org/@tensorflow%2ftfjs cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/@tensorflow%2ftfjs 649ms (cache miss)
+82 silly packumentCache full:https://registry.npmjs.org/@tensorflow%2ftfjs set size:undefined disposed:false
+83 silly fetch manifest @tensorflow/tfjs-react-native@*
+84 silly packumentCache full:https://registry.npmjs.org/@tensorflow%2ftfjs-react-native cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/@tensorflow%2ftfjs-react-native 651ms (cache miss)
+86 silly packumentCache full:https://registry.npmjs.org/@tensorflow%2ftfjs-react-native set size:undefined disposed:false
+87 silly fetch manifest @react-native-async-storage/async-storage@^1.13.0
+88 silly packumentCache full:https://registry.npmjs.org/@react-native-async-storage%2fasync-storage cache-miss
+89 http cache https://registry.npmjs.org/@react-native-async-storage%2fasync-storage 5ms (cache hit)
+90 silly packumentCache full:https://registry.npmjs.org/@react-native-async-storage%2fasync-storage set size:407246 disposed:false
+91 verbose stack Error: unable to resolve dependency tree
+91 verbose stack     at #failPeerConflict (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1404:25)
+91 verbose stack     at #loadPeerSet (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:1370:33)
+91 verbose stack     at async #buildDepStep (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:918:11)
+91 verbose stack     at async Arborist.buildIdealTree (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:170:7)
+91 verbose stack     at async Promise.all (index 1)
+91 verbose stack     at async Arborist.reify (/usr/local/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:110:5)
+91 verbose stack     at async Install.exec (/usr/local/lib/node_modules/npm/lib/commands/install.js:150:5)
+91 verbose stack     at async Npm.exec (/usr/local/lib/node_modules/npm/lib/npm.js:208:9)
+91 verbose stack     at async module.exports (/usr/local/lib/node_modules/npm/lib/cli/entry.js:67:5)
+92 error code ERESOLVE
+93 error ERESOLVE unable to resolve dependency tree
+94 error
+95 error While resolving: forme@1.0.0
+95 error Found: @react-native-async-storage/async-storage@2.2.0[2m[22m
+95 error [2mnode_modules/@react-native-async-storage/async-storage[22m
+95 error   @react-native-async-storage/async-storage@"2.2.0" from the root project
+95 error
+95 error Could not resolve dependency:
+95 error [95mpeer[39m @react-native-async-storage/async-storage@"^1.13.0" from @tensorflow/tfjs-react-native@1.0.0[2m[22m
+95 error [2mnode_modules/@tensorflow/tfjs-react-native[22m
+95 error   @tensorflow/tfjs-react-native@"*" from the root project
+95 error
+95 error Fix the upstream dependency conflict, or retry
+95 error this command with --force or --legacy-peer-deps
+95 error to accept an incorrect (and potentially broken) dependency resolution.
+96 error
+96 error
+96 error For a full report see:
+96 error /Users/illizm-alpha/Desktop/Studio Untitle/FORME/firebase/_logs/2026-02-28T17_05_04_586Z-eresolve-report.txt
+97 silly unfinished npm timer reify 1772298304690
+98 silly unfinished npm timer reify:loadTrees 1772298304690
+99 silly unfinished npm timer idealTree:buildDeps 1772298304764
+100 silly unfinished npm timer idealTree:#root 1772298304764
+101 verbose cwd /Users/illizm-alpha/Desktop/Studio Untitle/FORME
+102 verbose os Darwin 25.3.0
+103 verbose node v24.13.1
+104 verbose npm  v11.8.0
+105 notice
+105 notice New [33mminor[39m version of npm available! [33m11.8.0[39m -> [34m11.11.0[39m
+105 notice Changelog: [34mhttps://github.com/npm/cli/releases/tag/v11.11.0[39m
+105 notice To update run: [4mnpm install -g npm@11.11.0[24m
+105 notice  { force: true, Symbol(proc-log.meta): true }
+106 verbose exit 1
+107 verbose code 1
+108 error A complete log of this run can be found in: /Users/illizm-alpha/Desktop/Studio Untitle/FORME/firebase/_logs/2026-02-28T17_05_04_586Z-debug-0.log

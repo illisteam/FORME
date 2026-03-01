@@ -1,0 +1,18 @@
+'Log files:
+/Users/illizm-alpha/Desktop/Studio Untitle/FORME/firebase/_logs/2026-02-28T17_05_04_586Z-debug-0.log
+
+# npm resolution error report
+
+While resolving: forme@1.0.0
+Found: @react-native-async-storage/async-storage@2.2.0
+node_modules/@react-native-async-storage/async-storage
+  @react-native-async-storage/async-storage@"2.2.0" from the root project
+
+Could not resolve dependency:
+peer @react-native-async-storage/async-storage@"^1.13.0" from @tensorflow/tfjs-react-native@1.0.0
+node_modules/@tensorflow/tfjs-react-native
+  @tensorflow/tfjs-react-native@"*" from the root project
+
+Fix the upstream dependency conflict, or retry
+this command with --force or --legacy-peer-deps
+to accept an incorrect (and potentially broken) dependency resolution.
